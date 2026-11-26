@@ -1,0 +1,14 @@
+name: Host tests
+on:
+  push:
+  pull_request:
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Protocol, display and USB logging checks
+        run: bash tools/run_host_tests.sh
+      - name: Firmware checksums
+        working-directory: release
+        run: sha256sum -c SHA256SUMS.txt

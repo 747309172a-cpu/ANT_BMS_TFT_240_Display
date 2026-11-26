@@ -1,0 +1,17 @@
+build/
+*.elf
+*.map
+*.o
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+tools/.arduino-cli/
+# Local troubleshooting files and old firmware are not release artifacts.
+/*.bin
+tools/st7789_*/
+tools/tft_blue_*/
+release/ST7789_*
+docs/tft_fake_demo_round_ui.png
+docs/tft_smooth_preview.png
+docs/tft_layout_preview_v2.png
